@@ -1,0 +1,14 @@
+# personal data and your own solutions
+codeforces_problem_tracker*.xlsx
+handle.txt
+.cache_*.json
+.cph/
+~$*
+__pycache__/
+*.exe
+*.cpp
+*.c
+*.java
+*.py
+!fill_tracker.py
+!make_versions.py
